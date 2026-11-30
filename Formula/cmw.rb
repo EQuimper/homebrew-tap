@@ -1,25 +1,25 @@
 class Cmw < Formula
   desc "Fast, disk-cheap git worktrees for humans and AI agents: copy-on-write deps, .env that follows, safe cleanup, JSON output, no prompts."
   homepage "https://github.com/EQuimper/cleanmyworktree"
-  version "0.2.1"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/EQuimper/cleanmyworktree/releases/download/v0.2.1/cmw-aarch64-apple-darwin.tar.xz"
-      sha256 "7f21d17ed86b50415a8fabbe03f3cdd61ae642abf80e5847af19f9fd1ace9bad"
+      url "https://github.com/EQuimper/cleanmyworktree/releases/download/v0.3.0/cmw-aarch64-apple-darwin.tar.xz"
+      sha256 "3108aceb95eefc43b8a31bfa9c03827c5b352efab40dfb63b1a25b5ff943e2a6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EQuimper/cleanmyworktree/releases/download/v0.2.1/cmw-x86_64-apple-darwin.tar.xz"
-      sha256 "b264ebee270e823f2d71d1b4a40a7555a75fec8358d082dfb76851dc222d1824"
+      url "https://github.com/EQuimper/cleanmyworktree/releases/download/v0.3.0/cmw-x86_64-apple-darwin.tar.xz"
+      sha256 "e9be06d1196ca452163e384a9ccd4fa1f427070e7a3b6db21dbdf36f9cceeec5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/EQuimper/cleanmyworktree/releases/download/v0.2.1/cmw-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "e3ee3b44cea70618c01bc73b3058002e4d84113f42e2626f7538ba13d255a0bc"
+      url "https://github.com/EQuimper/cleanmyworktree/releases/download/v0.3.0/cmw-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "838a066b1d4b71c1bc94d086a1b140ee4cecdc888107bbfd740357e971b5245b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/EQuimper/cleanmyworktree/releases/download/v0.2.1/cmw-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "d972445ec4f09719bfd7c3375c61cfeb93c121c23c4b7ff05ea70f841a8ac59c"
+      url "https://github.com/EQuimper/cleanmyworktree/releases/download/v0.3.0/cmw-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "61ae2b7312559ce2e88eb5346ef4d2df8547796e74e6bc4dc076508d5db9309e"
     end
   end
   license "MIT"
